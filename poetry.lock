@@ -1966,14 +1966,14 @@ xai = ["langchain-xai"]
 
 [[package]]
 name = "langchain-aws"
-version = "1.10.4"
+version = "1.10.6"
 description = "An integration package connecting AWS and LangChain"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "langchain_aws-1.10.4-py3-none-any.whl", hash = "sha256:5ca9dd69367e5e1156521dfc530a4d2758f42e32b0318612f586adb668f690e7"},
-    {file = "langchain_aws-1.10.4.tar.gz", hash = "sha256:884a89adc9bf63cee101ea21b97e27255a1ee378c9ddc82278426f7a04e08a40"},
+    {file = "langchain_aws-1.10.6-py3-none-any.whl", hash = "sha256:ee9f3419169d5f79a4842bf9545e1b6976641bad40456829660054a9a919b91d"},
+    {file = "langchain_aws-1.10.6.tar.gz", hash = "sha256:ca070d137c3cffc1485c3937df9e1b8d7094cd276be1b1097113df2bff36501a"},
 ]
 
 [package.dependencies]
